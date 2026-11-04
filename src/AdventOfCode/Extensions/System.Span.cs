@@ -1,11 +1,14 @@
+using System.Runtime.CompilerServices;
+
 namespace System;
 
 public static class CharSpans
 {
-    extension(ReadOnlySpan<char> chars)
+    extension(span chars)
     {
         [Pure]
-        public bool Is(ReadOnlySpan<char> other)
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
+        public bool Is(span other)
             => chars.Equals(other, StringComparison.Ordinal);
     }
 }

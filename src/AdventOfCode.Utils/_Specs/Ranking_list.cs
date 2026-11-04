@@ -33,6 +33,7 @@ public class Rankings
         }
     }
 
+    [Explicit]
     [Test]
     public async Task Update_ranking_files()
     {

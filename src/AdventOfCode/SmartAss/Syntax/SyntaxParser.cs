@@ -1,5 +1,4 @@
 namespace SmartAss.Syntax;
-using CharSpan = ReadOnlySpan<char>;
 
 public class SyntaxParser
 {
@@ -11,7 +10,7 @@ public class SyntaxParser
 
     public int Position { get; private set; }
     public bool EndOfInput => Buffer.IsEmpty;
-    private CharSpan Buffer => ((CharSpan)Input)[Position..];
+    private span Buffer => ((span)Input)[Position..];
 
     public char? TryReadChar()
         => EndOfInput
@@ -28,7 +27,7 @@ public class SyntaxParser
         ? throw SyntaxError.EndOfInput
         : Input[Position];
 
-    public CharSpan ReadSpan(int size)
+    public span ReadSpan(int size)
     {
         if (size <= Buffer.Length)
         {

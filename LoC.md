@@ -144,7 +144,7 @@
 | [2021-05](src/AdventOfCode/2021/Day_05.cs) |   9 |    0.58 kb |
 | [2021-06](src/AdventOfCode/2021/Day_06.cs) |   7 |    0.32 kb |
 | [2021-07](src/AdventOfCode/2021/Day_07.cs) |  10 |    0.42 kb |
-| [2021-08](src/AdventOfCode/2021/Day_08.cs) |  35 |    1.35 kb |
+| [2021-08](src/AdventOfCode/2021/Day_08.cs) |  36 |    1.32 kb |
 | [2021-09](src/AdventOfCode/2021/Day_09.cs) |  23 |    0.69 kb |
 | [2021-10](src/AdventOfCode/2021/Day_10.cs) |  20 |    0.79 kb |
 | [2021-11](src/AdventOfCode/2021/Day_11.cs) |  24 |    0.95 kb |

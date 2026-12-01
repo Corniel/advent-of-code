@@ -1,6 +1,6 @@
 |  LoC |   # | Chart  |
 |-----:|----:|:-------|
-|   10 |  38 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
+|   10 |  39 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
 |   20 |  77 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
 |   30 |  53 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
 |   40 |  31 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
@@ -86,7 +86,7 @@
 | [2018-01](src/AdventOfCode/2018/Day_01.cs) |   9 |    0.25 kb |
 | [2018-02](src/AdventOfCode/2018/Day_02.cs) |  13 |    0.54 kb |
 | [2018-03](src/AdventOfCode/2018/Day_03.cs) |  13 |    0.67 kb |
-| [2018-04](src/AdventOfCode/2018/Day_04.cs) |  26 |    1.39 kb |
+| [2018-04](src/AdventOfCode/2018/Day_04.cs) |  26 |    1.32 kb |
 | [2018-05](src/AdventOfCode/2018/Day_05.cs) |  22 |    0.87 kb |
 | [2018-06](src/AdventOfCode/2018/Day_06.cs) |  23 |    1.21 kb |
 | [2018-07](src/AdventOfCode/2018/Day_07.cs) |  33 |    1.28 kb |
@@ -246,3 +246,4 @@
 | [2025-10](src/AdventOfCode/2025/Day_10.cs) |  37 |    1.64 kb |
 | [2025-11](src/AdventOfCode/2025/Day_11.cs) |  13 |    0.77 kb |
 | [2025-12](src/AdventOfCode/2025/Day_12.cs) |   7 |    0.23 kb |
+| [2026-01](src/AdventOfCode/2026/Day_01.cs) |   2 |    0.23 kb |

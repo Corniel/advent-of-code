@@ -1,5 +1,6 @@
 using Advent_of_Code.Diagnostics;
 using Advent_of_Code.Rankings;
+using Microsoft.VisualStudio.TestPlatform.TestHost;
 using SmartAss.Collections;
 using System.ComponentModel.DataAnnotations;
 using System.Reflection;
@@ -96,7 +97,7 @@ public class Reports
     [Test]
     public void LoC_per_day()
     {
-        var days = LinesOfCode.Select(AdventDate.All);
+        var days = LinesOfCode.Select(new("./../../../../"), AdventDate.All);
 
         var distribution = ItemCounter.New(days.Select(p => (p.LoC * 0.1).Ceil()));
         var factor = 40d / distribution.Max().Count;

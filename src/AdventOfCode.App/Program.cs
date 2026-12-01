@@ -119,7 +119,7 @@ public static class Program
 
     private static int Loc(AdventDate date)
     {
-        foreach (var file in LinesOfCode.Select(date))
+        foreach (var file in LinesOfCode.Select(Root, date))
         {
             Console.WriteLine(file);
         }

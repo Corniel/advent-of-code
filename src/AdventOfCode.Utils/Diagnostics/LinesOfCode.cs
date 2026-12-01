@@ -44,11 +44,11 @@ public record LinesOfCode(FileInfo Location, AdventDate Date)
 
     public override string ToString() => Invariant($"{Date}: {LoC,3} LoC, {Size,9:0.00 kB}");
 
-    public static IReadOnlyCollection<LinesOfCode> Select(AdventDate filter)
+    public static IReadOnlyCollection<LinesOfCode> Select(DirectoryInfo root, AdventDate filter)
         => AdventDate.AllAvailable()
             .Where(d => d.Part == 1 && d.Matches(filter))
             .Select(d => new LinesOfCode(
-                Location: new(Path.Combine($"./../../../../AdventOfCode/{d.Year}/Day_{d.Day:00}.cs")),
+                Location: new(Path.Combine(root.FullName, $"AdventOfCode/{d.Year}/Day_{d.Day:00}.cs")),
                 Date: new AdventDate(d.Year, d.Day, null)))
             .Where(code => code.Exists)
             .ToArray();

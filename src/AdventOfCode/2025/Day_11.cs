@@ -4,7 +4,7 @@ namespace Advent_of_Code_2025;
 /// There is a directed graph defined (without loops).
 ///
 /// Part one: Find the unique paths from you to out.
-/// Part two: Fint the unique paths from svr to out via fft and dac.
+/// Part two: Find the unique paths from svr to out via fft and dac.
 /// </summary>
 [Category(Category.PathFinding, Category.Graph)]
 public class Day_11

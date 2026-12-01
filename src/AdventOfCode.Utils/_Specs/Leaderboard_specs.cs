@@ -1,6 +1,5 @@
 using Advent_of_Code.Http;
 using Advent_of_Code.Rankings;
-using Qowaiv.IO;
 
 namespace Specs.Leaderboard_specs;
 
@@ -15,6 +14,7 @@ public class Leaderboard
 
     static FileInfo FileLocation(AdventDate date) => new(Path.Combine(Data.Location.FullName, $"{date.Year}/day_{date.Day:00}_leaderboard.html"));
 
+    [Explicit]
     [TestCase("?")]
     [TestCase("Corniel")]
     public void TODO_list(string name)
@@ -30,6 +30,7 @@ public class Leaderboard
         }
     }
 
+    [Explicit]
     [Test]
     public void Fetch_all() => Fetch(new AdventDate(null, null, 2));
 

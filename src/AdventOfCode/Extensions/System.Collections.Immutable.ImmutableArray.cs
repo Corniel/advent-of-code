@@ -13,6 +13,11 @@ public static class Immutables
 
         [Pure]
         [OverloadResolutionPriority(10)]
+        public ImmutableArray<TOut> Fix<TOut>(Func<T, TOut[]> selector)
+           => [.. array.SelectMany(selector)];
+
+        [Pure]
+        [OverloadResolutionPriority(10)]
         public IEnumerable<TOut> As<TOut>(Func<T, TOut> selector)
             => array.Select(selector);
 

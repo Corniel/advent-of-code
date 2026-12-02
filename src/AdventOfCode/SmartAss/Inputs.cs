@@ -67,19 +67,21 @@ public static class Inputs
 
     public static Inputs<T>? Parses<T>(Type defining, string str)
     {
-        if(ParseMethod<T>(defining) is not { } parse)
+        if (ParseMethod<T>(defining) is not { } parse)
         {
             return defining != typeof(T)
                 ? null
                 : throw new InvalidOperationException($"Could not resolve {typeof(T).ToCSharpString(true)}.Parse(string).");
         }
-
-        return new(str.Lines().Fix(l => (T)parse.Invoke(null, [l])));
+        return parse.ReturnType == typeof(T)
+            ? new(str.Lines().Fix(l => (T)parse.Invoke(null, [l])))
+            : new(str.Lines().Fix(l => (T[])parse.Invoke(null, [l])));
     }
+
     private static MethodInfo ParseMethod<T>(Type defining)
         => defining.GetMethods(Flags).Where(m
             => m.Name == nameof(Parse)
-            && m.ReturnType == typeof(T)
+            && m.ReturnType == typeof(T) || m.ReturnType == typeof(T[])
             && m.GetParameters() is { Length: 1 } pars
             && pars[0].ParameterType == typeof(string)).ToArray() is { Length: 1 } methods
         ? methods[0]

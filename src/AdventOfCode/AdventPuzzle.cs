@@ -1,5 +1,4 @@
 using System.Reflection;
-using static Advent_of_Code_2021.Day_24;
 
 namespace Advent_of_Code;
 

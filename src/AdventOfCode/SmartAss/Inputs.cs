@@ -87,6 +87,12 @@ public static class Inputs
         ? methods[0]
         : null;
 
+    extension(Lines inputs)
+    {
+        /// <inheritdoc cref="string.Concat{T}(IEnumerable{T}) "/>
+        public string Concat() => string.Concat(inputs);
+    }
+
     private static readonly BindingFlags Flags = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
     private static readonly MethodInfo parses = typeof(Inputs).GetMethod(nameof(Parses), Flags);
 }

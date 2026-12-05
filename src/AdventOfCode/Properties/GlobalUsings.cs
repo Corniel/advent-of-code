@@ -46,3 +46,4 @@ global using Point3Ds = SmartAss.Inputs<SmartAss.Numerics.Point3D>;
 global using Point4Ds = SmartAss.Inputs<SmartAss.Numerics.Point4D>;
 global using Sequances = SmartAss.Numerics.Sequence;
 global using span = System.ReadOnlySpan<char>;
+global using mspan = System.Span<char>;

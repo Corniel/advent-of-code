@@ -15,6 +15,13 @@ public static class ConsoleLogger
         return grid;
     }
 
+    public static Grid<T> Console<T>(this Grid<T> grid, Func<T, char> transform)
+    {
+        WriteLine(grid?.ToString(transform));
+        WriteLine();
+        return grid;
+    }
+
     public static CharGrid Console(this CharGrid grid)
     {
         WriteLine(grid?.ToString(c => c));

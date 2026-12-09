@@ -1,6 +1,5 @@
 using Advent_of_Code.Diagnostics;
 using Advent_of_Code.Rankings;
-using Microsoft.VisualStudio.TestPlatform.TestHost;
 using SmartAss.Collections;
 using System.ComponentModel.DataAnnotations;
 using System.Reflection;

@@ -22,6 +22,11 @@ public static class Immutables
             => array.Select(selector);
 
         [Pure]
+        [OverloadResolutionPriority(10)]
+        public ParallelQuery<TOut> AsParallel<TOut>(Func<T, TOut> selector)
+            => array.AsParallel().Select(selector);
+
+        [Pure]
         public bool Exists(Func<T, bool> predicate)
         {
             for (var i = 0; i < array.Count; i++)

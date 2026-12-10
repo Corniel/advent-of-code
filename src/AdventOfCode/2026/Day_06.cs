@@ -1,5 +1,3 @@
-using static Advent_of_Code_2026.Day_06;
-
 namespace Advent_of_Code_2026;
 
 /// <summary>

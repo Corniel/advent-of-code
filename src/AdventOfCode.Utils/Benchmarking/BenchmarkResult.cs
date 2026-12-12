@@ -8,8 +8,8 @@ public sealed record BenchmarkResult(AdventPuzzle Puzzle, string Log)
     public override string ToString()
         => $"{Puzzle.Date}: {Log,9}, {Order}" + Order.ComparesTo(Puzzle.Order) switch
         {
-            > 0 => $" > {Puzzle.Order}",
-            < 0 => $" < {Puzzle.Order}",
+            > 0 => $">{Puzzle.Order}",
+            < 0 => $"<{Puzzle.Order}",
             _ =>  string.Empty,
         };
 }

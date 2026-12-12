@@ -15,7 +15,7 @@ public class Day_18
     [Example(answer: 1445, "5 + (8 * 3 + 9 + 3 * 4 * 3)")]
     [Example(answer: 669060, "5 * 9 * (7 * 3 * 3 + 9 * 3 + (8 + 6 * 4))")]
     [Example(answer: 23340, "((2 + 4 * 9) * (6 + 9 * 8 + 6) + 6) + 2 + 4 * 2")]
-    [Puzzle(answer: 122438593522757, O.μs10)]
+    [Puzzle(answer: 122438593522757, O.μs100)]
     public long part_two(Inputs<Parentheses> input) => input.Sum(token => token.Parenthese().Value);
 
     public interface Token;

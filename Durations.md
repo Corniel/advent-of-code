@@ -1,13 +1,13 @@
 |   Order |   # | Chart                                              |
 |--------:|----:|:---------------------------------------------------|
 |   10 ns |   6 | ⭐⭐⭐ |
-|  100 ns |  26 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
-|    1 μs |  47 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
-|   10 μs |  73 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
-|  100 μs | 117 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
-|    1 ms |  73 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
-|   10 ms |  71 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
-|  100 ms |  45 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
+|  100 ns |  24 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
+|    1 μs |  48 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
+|   10 μs |  72 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
+|  100 μs | 118 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
+|    1 ms |  74 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
+|   10 ms |  74 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
+|  100 ms |  42 | ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ |
 |   1 sec |  10 | ⭐⭐⭐⭐ |
 |  10 sec |   2 | ⭐ |
 
@@ -142,8 +142,8 @@
 | [2017-24-1](src/AdventOfCode/2017/Day_24.cs) |   10 ms |
 | [2017-24-2](src/AdventOfCode/2017/Day_24.cs) |   10 ms |
 | [2017-25-1](src/AdventOfCode/2017/Day_25.cs) |   10 ms |
-| [2018-01-1](src/AdventOfCode/2018/Day_01.cs) |  100 ns |
-| [2018-01-2](src/AdventOfCode/2018/Day_01.cs) |    1 ms |
+| [2018-01-1](src/AdventOfCode/2018/Day_01.cs) |    1 μs |
+| [2018-01-2](src/AdventOfCode/2018/Day_01.cs) |  100 μs |
 | [2018-02-1](src/AdventOfCode/2018/Day_02.cs) |   10 μs |
 | [2018-02-2](src/AdventOfCode/2018/Day_02.cs) |  100 μs |
 | [2018-03-1](src/AdventOfCode/2018/Day_03.cs) |   10 ms |
@@ -234,7 +234,7 @@
 | [2020-17-1](src/AdventOfCode/2020/Day_17.cs) |    1 ms |
 | [2020-17-2](src/AdventOfCode/2020/Day_17.cs) |   10 ms |
 | [2020-18-1](src/AdventOfCode/2020/Day_18.cs) |   10 μs |
-| [2020-18-2](src/AdventOfCode/2020/Day_18.cs) |   10 μs |
+| [2020-18-2](src/AdventOfCode/2020/Day_18.cs) |  100 μs |
 | [2020-19-1](src/AdventOfCode/2020/Day_19.cs) |    1 ms |
 | [2020-19-2](src/AdventOfCode/2020/Day_19.cs) |    1 ms |
 | [2020-20-1](src/AdventOfCode/2020/Day_20.cs) |   10 ms |
@@ -260,8 +260,8 @@
 | [2021-05-2](src/AdventOfCode/2021/Day_05.cs) |   10 ms |
 | [2021-06-1](src/AdventOfCode/2021/Day_06.cs) |  100 ns |
 | [2021-06-2](src/AdventOfCode/2021/Day_06.cs) |  100 ns |
-| [2021-07-1](src/AdventOfCode/2021/Day_07.cs) |  100 μs |
-| [2021-07-2](src/AdventOfCode/2021/Day_07.cs) |  100 μs |
+| [2021-07-1](src/AdventOfCode/2021/Day_07.cs) |    1 ms |
+| [2021-07-2](src/AdventOfCode/2021/Day_07.cs) |    1 ms |
 | [2021-08-1](src/AdventOfCode/2021/Day_08.cs) |   10 μs |
 | [2021-08-2](src/AdventOfCode/2021/Day_08.cs) |   10 μs |
 | [2021-09-1](src/AdventOfCode/2021/Day_09.cs) |    1 ms |
@@ -336,13 +336,13 @@
 | [2022-20-1](src/AdventOfCode/2022/Day_20.cs) |   10 ms |
 | [2022-20-2](src/AdventOfCode/2022/Day_20.cs) |  100 ms |
 | [2022-21-1](src/AdventOfCode/2022/Day_21.cs) |  100 μs |
-| [2022-21-2](src/AdventOfCode/2022/Day_21.cs) |  100 μs |
+| [2022-21-2](src/AdventOfCode/2022/Day_21.cs) |    1 ms |
 | [2022-22-1](src/AdventOfCode/2022/Day_22.cs) |  100 μs |
 | [2022-22-2](src/AdventOfCode/2022/Day_22.cs) |  100 μs |
 | [2022-23-1](src/AdventOfCode/2022/Day_23.cs) |    1 ms |
 | [2022-23-2](src/AdventOfCode/2022/Day_23.cs) |  100 ms |
 | [2022-24-1](src/AdventOfCode/2022/Day_24.cs) |   10 ms |
-| [2022-24-2](src/AdventOfCode/2022/Day_24.cs) |  100 ms |
+| [2022-24-2](src/AdventOfCode/2022/Day_24.cs) |   10 ms |
 | [2022-25-1](src/AdventOfCode/2022/Day_25.cs) |    1 μs |
 | [2023-01-1](src/AdventOfCode/2023/Day_01.cs) |  100 μs |
 | [2023-01-2](src/AdventOfCode/2023/Day_01.cs) |    1 ms |
@@ -353,7 +353,7 @@
 | [2023-04-1](src/AdventOfCode/2023/Day_04.cs) |   10 μs |
 | [2023-04-2](src/AdventOfCode/2023/Day_04.cs) |  100 μs |
 | [2023-05-1](src/AdventOfCode/2023/Day_05.cs) |  100 μs |
-| [2023-05-2](src/AdventOfCode/2023/Day_05.cs) |    1 ms |
+| [2023-05-2](src/AdventOfCode/2023/Day_05.cs) |  100 μs |
 | [2023-06-1](src/AdventOfCode/2023/Day_06.cs) |  100 ns |
 | [2023-06-2](src/AdventOfCode/2023/Day_06.cs) |  100 ns |
 | [2023-07-1](src/AdventOfCode/2023/Day_07.cs) |  100 μs |
@@ -416,14 +416,14 @@
 | [2024-13-1](src/AdventOfCode/2024/Day_13.cs) |    1 μs |
 | [2024-13-2](src/AdventOfCode/2024/Day_13.cs) |    1 μs |
 | [2024-14-1](src/AdventOfCode/2024/Day_14.cs) |    1 μs |
-| [2024-14-2](src/AdventOfCode/2024/Day_14.cs) |  100 ms |
-| [2024-14](src/AdventOfCode/2024/Day_14.cs) |  100 ms |
+| [2024-14-2](src/AdventOfCode/2024/Day_14.cs) |   10 ms |
+| [2024-14](src/AdventOfCode/2024/Day_14.cs) |   10 ms |
 | [2024-15-1](src/AdventOfCode/2024/Day_15.cs) |  100 μs |
 | [2024-15-2](src/AdventOfCode/2024/Day_15.cs) |  100 μs |
 | [2024-16-1](src/AdventOfCode/2024/Day_16.cs) |    1 ms |
 | [2024-16-2](src/AdventOfCode/2024/Day_16.cs) |    1 ms |
 | [2024-17-1](src/AdventOfCode/2024/Day_17.cs) |  100 ns |
-| [2024-17-2](src/AdventOfCode/2024/Day_17.cs) |  100 ns |
+| [2024-17-2](src/AdventOfCode/2024/Day_17.cs) |  100 μs |
 | [2024-18-1](src/AdventOfCode/2024/Day_18.cs) |    1 ms |
 | [2024-18-2](src/AdventOfCode/2024/Day_18.cs) |  100 ms |
 | [2024-19-1](src/AdventOfCode/2024/Day_19.cs) |  100 μs |

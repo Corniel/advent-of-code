@@ -8,7 +8,7 @@ public class Day_05
     public long part_one(GroupedLines groups) => Process(groups, One);
 
     [Example(answer: 46, Example._1)]
-    [Puzzle(answer: 6082852L, O.ms)]
+    [Puzzle(answer: 6082852L, O.μs100)]
     public long part_two(GroupedLines groups) => Process(groups, Two);
 
     static IEnumerable<Int64Range> One(long[] ns) => ns.Select(n => new Int64Range(n));
@@ -29,7 +29,7 @@ public class Day_05
                 foreach (var section in sources.Select(s => s.Intersection(map.Range)).Where(i => !i.IsEmpty))
                 {
                     unchanged = unchanged.Except(section);
-                    targets = targets.Merge([map.Next(section)]);
+                    targets = targets.Merge(map.Next(section));
                 }
             }
             sources = targets.Merge(unchanged);

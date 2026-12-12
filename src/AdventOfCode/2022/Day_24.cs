@@ -14,7 +14,7 @@ public class Day_24
 
     [Example(answer: 54, Example._1)]
     [Example(answer: 809, Example._2)]
-    [Puzzle(answer: 851, O.ms100)]
+    [Puzzle(answer: 851, O.ms10)]
     public int part_two(CharPixels chars)
     {
         var state = State.Parse(chars);

@@ -8,7 +8,7 @@ public class Day_21
     public long part_one(Lines lines) => Expressions(lines).Value("root");
 
     [Example(answer: 301, Example._1)]
-    [Puzzle(answer: 3769668716709, O.μs100)]
+    [Puzzle(answer: 3769668716709, O.ms)]
     public long part_two(Lines lines)
     {
         var pars = Expressions(lines);

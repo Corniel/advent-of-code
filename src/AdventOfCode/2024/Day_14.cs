@@ -44,7 +44,7 @@ public partial class Day_14
     /// #.............................#
     /// ###############################
     /// </remarks>
-    [Puzzle(answer: 6771, null, 101, 103, O.ms100)]
+    [Puzzle(answer: 6771, null, 101, 103, O.ms10)]
     public int part_two(Ints numbers, int wide, int tall)
     {
         var map = new Grid<bool>(wide, tall);

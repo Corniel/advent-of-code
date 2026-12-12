@@ -3,6 +3,7 @@
   <PropertyGroup>
     <RootNamespace>Advent_of_Code</RootNamespace>
     <IsTestProject>true</IsTestProject>
+    <Nullable>enable</Nullable>
   </PropertyGroup>
 
   <ItemGroup Label="Templates">
@@ -25,9 +26,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Update="nuget.config">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
+    <None Include="nuget.config" CopyToOutputDirectory="Always" />
   </ItemGroup>
 
 </Project>
